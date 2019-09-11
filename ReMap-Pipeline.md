@@ -10,6 +10,7 @@ ReMap pipeline is made of several workflows following each other.
 
 ### Snakefile remap v4
 Main workflow with steps from downloading fastq to peakcalling.
+
 #### Snakefile remap v4 bigwig 
 This workflow is a spin-off Snakefile remap v4 doing bigwig file from fastq.
 
