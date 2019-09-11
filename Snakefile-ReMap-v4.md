@@ -66,7 +66,28 @@ All information can be overridden for each rules.
 
 /!\ thread for bowtie2 much match the one in snakemake_config !! /!\
 
-### Annotation files
+### Metadata (tab) files
+
+Metadata files are necessary to run the workflow. There is an metadata file per experiment
+Metadata files are created from a big annoation file by python scripts 2.scripts/utils/python3/extract_info_download_encode_v4.py for ENCODE data or 2.scripts/utils/python3/extract_info_download_v3.py for GEO data.
+They both need an annotation file containing all data you want to run.
+
+Annotation file must contain one experiment per line.
+It must have at least 6 columns with the following headers:
+*ID: ID from database of origin (ex GSE*, ENC*, etc)
+*TARGET: Official name of target protein
+*BIOTYPE + modification: name of biotype and modification separated by "_" if there is (BIOTYPE_MODIFICATION)
+*Replicat ID: ID of experiement replicat from database of origin separate by ";"
+*Control ID:ID of control replicat from database of origin separate by ";"
+*Corresponding ENA ID: SRP*
+
+Metadata files format is one replicat/control per line with 5 columns:
+* "filename": final name of file. Are ReMap like <ID>.<PROTEIN>.<BIOTYPE>
+* "control": 1 if it is a control, 0 if not
+* "library": library type PAIRED or SINGLE
+* "url": Full url where files are
+* "md5": MD5 for specific file
+
 
 ### Snakemake config
 JSON file containing all information necessary to run the workflow. 
