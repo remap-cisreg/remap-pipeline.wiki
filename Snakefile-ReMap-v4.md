@@ -9,8 +9,37 @@ Main workflow with steps from downloading fastq to peakcalling.
 ## Requirements
 
 ### Software
-If you have Conda, all environment recipes we used for ReMap 2020 are in 2.scripts/rules/current.
+If you have Conda, all environment recipes we used for ReMap 2020 are in 2.scripts/conda_envirronment in YAML format.
 Docker/Singularity images are not in this because of space issues.
 
-If you don't want to want to use Conda or want to create your own images here are the required tools and version :+1: Aria2 :>
-* 
+If you don't want to want to use Conda or want to create your own images here are the required tools and versions:
+* Aria2 >= 1.34.0
+* Trim Galore >= 0.4.3
+* Bowtie2 >= 2.3.4.1
+* Samtools >= 1.9
+* Macs2 >= 2.1.1.20160309
+
+### Config files
+Config files are in JSON format only. They can be anywhere, but we recommend that you put them in 2.scripts/cluster_configuration or 2.scripts/snakemake_configuration for organisation. They are files specific to Snakemake workflow.
+
+#### Cluster config
+JSON files containing information needed to run the workflow on cluster architecture (for more information  https://snakemake.readthedocs.io/en/stable/snakefiles/configuration.html?highlight=cluster#cluster-configuration). 
+If you want to quickly run the workflow, just modify one example already in 2.scripts/cluster_configuration.
+
+Minimum information are in the __default__ are:
+* "queue": name of the queue.
+* "node": number of node used by each rules.
+* "thread": number of cpu per tasks used by each rules.
+* "stdout": Where standard output for each files are written. 
+* "stderr": Where standard error for each files are written
+/!\ for stdout and stdout the name of the files contain the wildcards. As wildcards are not the same for all the rules keep:
+- {wildcards.replicat_name} for default
+- {wildcards.fastq_name} for aria2
+- {wildcards.replicat_name_paired} for delete_trim_paired
+
+
+Depending on your Job manager other parameters can be given (contact your sysadmin)
+* "ntasks"
+
+All information can be overridden for each rules.
+/!\ thread for bowtie2 much match the one in snakemake_config !! /!\
