@@ -8,7 +8,7 @@ This git contain all files necessary to run analysis ReMap style from annotation
 ## Project Structure 
 ReMap pipeline is made of several workflows following each other.
 
-### Snakefile remap v4
+### [ReMap v4](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-ReMap-v4)
 Main workflow with steps from downloading fastq to peakcalling.
 
 #### Snakefile remap v4 bigwig 
