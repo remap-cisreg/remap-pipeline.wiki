@@ -2,7 +2,16 @@
 Main workflow with steps from downloading fastq to peakcalling.
 
 # Quick Usage
-A more in depth explanation is [here](#Usage)
+A more in depth explanation is [here](#Usage).
+
+1. Extract relevant info from annotation files with 2.scripts/utils/python3/extract_info_download_encode_v4.py for ENCODE data or 2.scripts/utils/python3/extract_info_download_v3.py for GEO data.
+2. Create config files for snakemake and cluster
+3. Run snakemake 
+> For slurm 
+> snakemake *(--use-singularity|--use-conda)* --singularity-args "-B /path/to/working_directory:/path/to/working_directory" --snakefile 2.scripts/snakefiles_workflow/Snakefile_remap_v4.py --cluster-config 2.scripts/cluster_configuration/EXAMPLE_cluster_slurm.json --cluster "sbatch --job-name {cluster.job-name} -p {cluster.partition} --ntasks {cluster.ntasks} --cpus-per-task={cluster.thread}  -o {cluster.stdout} -e {cluster.stderr} --time {cluster.time}  --mem-per-cpu={cluster.memory} " --configfile 2.scripts/snakemake_configuration/EXAMPLE_Snakefile_config_remap.json --resources res=150 --cores *X*
+> For Torque
+snakemake *(--use-singularity|--use-conda)* --snakefile 2.scripts/snakefiles_workflow/Snakefile_remap_v4.py --printshellcmds --cores *X* --cluster-config .scripts/cluster_configuration/EXAMPLE_cluster_torque.json --cluster "qsub -V -q {cluster.queue} -l nodes={cluster.node}:ppn={cluster.thread} -o {cluster.stdout} -e {cluster.stderr}" --configfile 2.scripts/snakemake_configuration/EXAMPLE_Snakefile_config_remap.json  --use-conda
+
 
 ## Rulegraph
 [[https://github.com/remap-cisreg/remap-pipeline/blob/master/wiki/images/rulegraph.svg|alt=rulegraph]]
