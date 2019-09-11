@@ -11,10 +11,11 @@ ReMap pipeline is made of several workflows following each other.
 ### Snakefile remap v4
 Main workflow with steps from downloading fastq to peakcalling.
 
-[[https://github.com/remap-cisreg/remap-pipeline/blob/master/wiki/images/rulegraph.svg|alt=ReMap v4]]
-
 #### Snakefile remap v4 bigwig 
 This workflow is a spin-off Snakefile remap v4 doing bigwig file from fastq.
+
+[[https://github.com/remap-cisreg/remap-pipeline/blob/master/wiki/images/rulegraph.svg|alt=ReMap v4]]
+
 
 ### Snakefile post proccessing(chip_exo)
 Workflow creating the workflow catalog from peak calling. It does quality control.
