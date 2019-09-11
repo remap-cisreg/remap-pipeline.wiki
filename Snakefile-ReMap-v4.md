@@ -1,17 +1,17 @@
-# Description
+#Description
 Main workflow with steps from downloading fastq to peakcalling.
 
-# Quick Usage
-A more in depth explanation is (here)[# Usage]
+#Quick Usage
+A more in depth explanation is [here](#Usage)
 
-## Rulegraph
+##Rulegraph
 [[https://github.com/remap-cisreg/remap-pipeline/blob/master/wiki/images/rulegraph.svg|alt=rulegraph]]
 
-# Usage
+#Usage
 
-## Requirements
+##Requirements
 
-### Software
+###Software
 If you have Conda, all environment recipes we used for ReMap 2020 are in 2.scripts/conda_envirronment in YAML format.
 Docker/Singularity images are not in this because of space issues.
 
@@ -22,10 +22,10 @@ If you don't want to want to use Conda or want to create your own images here ar
 * Samtools >= 1.9
 * Macs2 >= 2.1.1.20160309
 
-### Config files
+###Config files
 Config files are in JSON format only. They can be anywhere, but we recommend that you put them in 2.scripts/cluster_configuration or 2.scripts/snakemake_configuration for organisation. They are files specific to Snakemake workflow.
 
-#### Cluster config
+####Cluster config
 JSON files containing information needed to run the workflow on cluster architecture (for more information  https://snakemake.readthedocs.io/en/stable/snakefiles/configuration.html?highlight=cluster#cluster-configuration). 
 If you want to quickly run the workflow, just modify one example already in 2.scripts/cluster_configuration.
 
@@ -55,12 +55,12 @@ All information can be overridden for each rules.
 
 /!\ thread for bowtie2 much match the one in snakemake_config !! /!\
 
-### Annotation files
+###Annotation files
 
-### Snakemake config
+###Snakemake config
 JSON file containing all information necessary to run the workflow. 
 Examples are in 2.scripts/snakemake_configuration.
 JSON structure should not be changed unless you are an expert Snakemake user.
 
-#### Launch file
+####Launch file
 
