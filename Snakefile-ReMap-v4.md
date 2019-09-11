@@ -32,14 +32,22 @@ Minimum information are in the __default__ are:
 * "thread": number of cpu per tasks used by each rules.
 * "stdout": Where standard output for each files are written. 
 * "stderr": Where standard error for each files are written
+
 /!\ for stdout and stdout the name of the files contain the wildcards. As wildcards are not the same for all the rules keep:
+
 - {wildcards.replicat_name} for default
 - {wildcards.fastq_name} for aria2
 - {wildcards.replicat_name_paired} for delete_trim_paired
 
 
-Depending on your Job manager other parameters can be given (contact your sysadmin)
-* "ntasks"
+Depending on your Job manager other parameters can be given (contact your sysadmin). 
+We used:
+* "ntasks": number of task per job
+* "time": time wall for each rules
+* "memory": memory for each rules (Be careful depending on cluster configuration asking more memory can request more cpu)
+* "mail-type": send a mail at specific steps of a workflow
+* "mail-user": where to send the mail
 
 All information can be overridden for each rules.
+
 /!\ thread for bowtie2 much match the one in snakemake_config !! /!\
