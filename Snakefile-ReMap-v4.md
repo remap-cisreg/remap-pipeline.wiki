@@ -51,3 +51,8 @@ We used:
 All information can be overridden for each rules.
 
 /!\ thread for bowtie2 much match the one in snakemake_config !! /!\
+
+#### Snakemake config
+JSON file containing all information necessary to run the workflow. 
+Examples are in 2.scripts/snakemake_configuration.
+JSON structure should not be changed unless you are an expert Snakemake user.
