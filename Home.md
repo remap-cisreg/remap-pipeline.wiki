@@ -14,10 +14,10 @@ Main workflow with steps from downloading fastq to peakcalling.
 #### Snakefile remap v4 bigwig 
 This workflow is a spin-off Snakefile remap v4 doing bigwig file from fastq.
 
-### Snakefile post proccessing(chip_exo)
+### [Post proccessing](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Post-Processing)
 Workflow creating the workflow catalog from peak calling. It does quality control.
 
-### Snakefile non redundant
+### [Non redundant](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Non-Redudant)
 Workflow creating all and non redundant files peaks per TF and BIOTYPE  from ReMap catalog.
 
 # Table of Contents
