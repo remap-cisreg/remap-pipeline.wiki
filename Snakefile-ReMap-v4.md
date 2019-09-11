@@ -1,6 +1,9 @@
 # Description
 Main workflow with steps from downloading fastq to peakcalling.
 
+# Quick Usage
+A more in depth explanation is (here)[# Usage]
+
 ## Rulegraph
 [[https://github.com/remap-cisreg/remap-pipeline/blob/master/wiki/images/rulegraph.svg|alt=rulegraph]]
 
