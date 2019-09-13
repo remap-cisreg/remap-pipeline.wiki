@@ -22,3 +22,6 @@ Workflow creating all and non redundant files peaks per TF and BIOTYPE  from ReM
 
 # Table of Contents
 1. Installation
+
+# Citation 
+Manuscript in preparation. 
