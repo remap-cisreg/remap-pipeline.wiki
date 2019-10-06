@@ -8,16 +8,16 @@ This git contain all files necessary to run analysis ReMap style from annotation
 ## Project Structure 
 ReMap pipeline is made of several workflows following each other.
 
-### [ReMap v4](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-ReMap-v4)
+### [Main Workflow: ReMap v4](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-ReMap-v4)
 Main workflow with steps from downloading fastq to peakcalling.
 
-#### Snakefile remap v4 bigwig 
+### ReMap v4 with bigwig compute
 This workflow is a spin-off Snakefile remap v4 doing bigwig file from fastq.
 
-### [Post proccessing](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Post-Processing)
+### [Post processing](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Post-Processing)
 Workflow creating the workflow catalog from peak calling. It does quality control.
 
-### [Non redundant](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Non-Redudant)
+### [Non redundant processing](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-Non-Redudant)
 Workflow creating all and non redundant files peaks per TF and BIOTYPE  from ReMap catalog.
 
 # Table of Contents
