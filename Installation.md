@@ -4,7 +4,10 @@ git pull git@github.com:remap-cisreg/remap-pipeline.git
 ```
 
 ## Conda install
-You don't need to install specific Conda environnements. Snakemake will create them from recipes in `2.scripts/conda_envirronment` during its first run in `.snakemake/conda`
+
+You don't need to install specific Conda environments. 
+Snakemake will create them from recipes in `2.scripts/conda_envirronment` during its first run.
+Conda environments will be in the `.snakemake/conda` folder in the working directory.
 
 
 ## Docker images install
