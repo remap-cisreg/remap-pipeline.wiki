@@ -4,15 +4,9 @@ git pull git@github.com:remap-cisreg/remap-pipeline.git
 ```
 
 ## Conda install
-```
-conda install -c bioconda bowtie2
-conda install -c bioconda samtools
-conda install -c bioconda bedtools
-conda install -c bioconda trim-galore 
-conda install -c bioconda aria2
-conda install -c bioconda phantompeakqualtools
-conda install -c bioconda ucsc-bedtobigbed
-```
+You don't need to install specific Conda environnements. Snakemake will create them from recipes in `2.scripts/conda_envirronment` during its first run in `.snakemake/conda`
+
+
 ## Docker images install
 
 Docker images are found in the **Repository list** on [DockerHub](https://cloud.docker.com/u/benoitballester/repository/list)
