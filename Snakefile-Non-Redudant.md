@@ -1,6 +1,6 @@
 # Description
 
-This workflow creates non redudant files per TFs and Biotype. From a ReMap like all files it creates a directory per TF and per Biotype. In those directories are a file containing all peaks file and a non redundant file for this feature. 
+This workflow creates non redudant files per TFs and Biotypes. From a ReMap like all files it creates a directory per TF and per Biotype. In those directories are a file containing all peaks file and a non redundant file for this feature. 
 It also creates for each TF a Fasta file containing sequences where them bind.
 
 # Quick Usage
