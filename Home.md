@@ -1,9 +1,12 @@
 # What is ReMap ?
 ReMap is a project which goal is to provide the largest catalogue of high-quality regulatory regions resulting from a large-scale integrative analysis of hundreds of transcription factors and general components of the transcriptional machinery from DNA-binding experiments. Check ReMap us here [http://remap.univ-amu.fr/](http://remap.univ-amu.fr/)
 
-# What does this git contain ?
+## What does this git contain ?
 
-This git contain all files necessary to run analysis ReMap style from annotation files to the final product !
+This git contain all files necessary to run analysis ReMap style from annotation files to the final bed catalogue. 
+
+## [Installation](https://github.com/remap-cisreg/remap-pipeline/wiki/Installation) 
+Install the necessary environments in Conda or Docker.
 
 ## Project Structure 
 ReMap pipeline is made of several workflows following each other.
