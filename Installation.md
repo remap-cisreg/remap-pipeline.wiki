@@ -4,8 +4,15 @@ git pull git@github.com:remap-cisreg/remap-pipeline.git
 ```
 
 ## Conda install
-
-
+```
+conda install -c bioconda bowtie
+conda install -c bioconda samtools
+conda install -c bioconda bedtools
+conda install -c bioconda trim-galore 
+conda install -c bioconda aria2
+conda install -c bioconda phantompeakqualtools
+conda install -c bioconda ucsc-bedtobigbed
+```
 ## Docker images install
 
 Docker images are found in the **Repository list** on [DockerHub](https://cloud.docker.com/u/benoitballester/repository/list)
