@@ -5,7 +5,7 @@ git pull git@github.com:remap-cisreg/remap-pipeline.git
 
 ## Conda install
 ```
-conda install -c bioconda bowtie
+conda install -c bioconda bowtie2
 conda install -c bioconda samtools
 conda install -c bioconda bedtools
 conda install -c bioconda trim-galore 
