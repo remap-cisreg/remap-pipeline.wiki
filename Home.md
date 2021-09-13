@@ -6,10 +6,10 @@ ReMap is a project which goal is to provide the largest catalogue of high-qualit
 This git contain all files necessary to run analysis ReMap style from annotation files to the final bed catalogue. ReMap pipeline is made of several workflows following each other.
 
 ### Table of Contents
-1. [Installation](##Installation)
-2. [Main Workflow](##MainWorkflow:ReMapv4)
-3. [Post processing](##Post processing)
-4. [Non redundant processing](##Non redundant processing)
+1. [Installation](#Installation)
+2. [Main Workflow](#Main-Workflow)
+3. [Post processing](#Post-processing)
+4. [Non redundant processing](#Non-redundant-processing)
 
 ## Installation
 Install the necessary environments in Conda or Docker.
@@ -50,11 +50,11 @@ Please refer to [Sylabs.io](https://singularity.lbl.gov/docs-docker)
 
 
 
-## [Main Workflow: ReMap v4](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-ReMap-v4)
-Main workflow with steps from downloading fastq to peakcalling.
+## [Main Workflow](https://github.com/remap-cisreg/remap-pipeline/wiki/Snakefile-ReMap-v4)
+Main workflow (ReMap v4) with steps from downloading fastq to peakcalling.
 
 ### Quick Usage
-A more in depth explanation is [here](##Usage).
+A more in depth explanation is [here](#Usage).
 
 1. Extract relevant info from annotation files with 2.scripts/utils/python3/extract_info_download_encode_v4.py for ENCODE data or 2.scripts/utils/python3/extract_info_download_v3.py for GEO data.
 2. Create config files for snakemake and cluster
