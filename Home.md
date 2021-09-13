@@ -11,7 +11,7 @@ This git contain all files necessary to run analysis ReMap style from annotation
 3. [Post processing](#Post-processing)
 4. [Non redundant processing](#Non-redundant-processing)
 
-## Installation
+## [Installation](https://github.com/remap-cisreg/remap-pipeline/wiki/Installation)
 Install the necessary environments in Conda or Docker.
 
 ### Git pull code
