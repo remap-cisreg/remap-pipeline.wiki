@@ -38,7 +38,7 @@ docker pull benoitballester/remap_phantompeakqualtools:latest
 docker pull benoitballester/remap_trimgalore:latest
 docker pull benoitballester/remap_bedtools:latest
 docker pull benoitballester/remap_samtools:latest
-docker pull benoitballester/remap_ucsc_apps:latest### Quick Usage
+docker pull benoitballester/remap_ucsc_apps:latest
 ``` 
 
 ### Singularity images install
