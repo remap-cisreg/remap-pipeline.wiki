@@ -8,7 +8,7 @@ This git contain all files necessary to run analysis ReMap style from annotation
 ## Installation
 Install the necessary environments in Conda or Docker.
 
-# Git pull code
+### Git pull code
 ```
 git pull git@github.com:remap-cisreg/remap-pipeline.git
 ```
