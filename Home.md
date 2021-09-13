@@ -8,7 +8,7 @@ This git contain all files necessary to run analysis ReMap style from annotation
 ## Installation
 Install the necessary environments in Conda or Docker.
 
-## Git pull code
+# Git pull code
 ```
 git pull git@github.com:remap-cisreg/remap-pipeline.git
 ```
@@ -39,8 +39,7 @@ docker pull benoitballester/remap_ucsc_apps:latest
 
 If you use singularity, you will need to convert them into singularity images. 
 Please refer to [Sylabs.io](https://singularity.lbl.gov/docs-docker)
-```
-```
+
 
 ## Project Structure 
 ReMap pipeline is made of several workflows following each other.
